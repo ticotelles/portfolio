@@ -19,13 +19,16 @@ export const projects: readonly Project[] = [
     description: 'Implementação de uma funcionalidade de visualização e consulta do relacionamento entre lançamentos financeiros de contas a receber, melhorarando a rastreabilidade financeira, facilitando a conferências de valores e evitando inconsistências na identificação dos vínculos entre contas a receber e NFS-e',
     problem: 'O cliente precisava seguir um processo com várias etapas dentro do sistema para conseguir visualizar as notas fiscais relacionadas a um lançamento.',
     features: ['Visualização centralizada de lançamentos e NFS-e relacionados',
-      'Suporte a relacionamentos muitos-para-muitos (N:N)',
-      'Consulta de múltiplos lançamentos e notas fiscais em um único modal',
+      'Consulta de múltiplos lançamentos com relacionamentos muitos-para-muitos (N:N) e notas fiscais em um único modal',
       'Exibição e conferência do valor total das notas fiscais',
       'Rastreabilidade entre registros financeiros e notas fiscais',],
     techIds: ['csharp', 'dotnet', 'windowsForms', 'postgresql'],
     placeholder: 'Selecta Sistemas Ltda',
     isPlaceholder: true,
+    demo: {
+      label: 'Ver projeto',
+      href: 'https://arquivex.com/',
+    },
   },
   {
     id: 'projeto-2',
