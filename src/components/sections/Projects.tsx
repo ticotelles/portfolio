@@ -10,7 +10,7 @@ import type { Project } from '@/types';
 function ProjectPreview({ project }: { project: Project }) {
   const { image } = project;
   return (
-    <div className="relative aspect-[16/9] overflow-hidden rounded-t-2xl border-b border-line bg-ink-800">
+    <div className="relative aspect-[16/9] p-2 overflow-hidden rounded-t-2xl border-b border-line bg-ink-800">
       {image ? (
         <img
           src={image.src}
@@ -19,7 +19,7 @@ function ProjectPreview({ project }: { project: Project }) {
           height={image.height}
           loading="lazy"
           decoding="async"
-          className="size-full object-cover transition-transform duration-700 ease-out group-hover/card:scale-105"
+          className="size-full rounded-t-2xl object-cover transition-transform duration-700 ease-out group-hover/card:scale-105"
         />
       ) : (
         <div
@@ -33,7 +33,7 @@ function ProjectPreview({ project }: { project: Project }) {
       )}
       {project.isPlaceholder ? (
         <span className="absolute left-3 top-3 rounded-md border border-accent/30 bg-ink-950/80 px-2 py-1 font-mono text-[10px] uppercase tracking-wider text-accent">
-          Exemplo · edite src/data/projects.ts
+          {project.placeholder}
         </span>
       ) : null}
     </div>

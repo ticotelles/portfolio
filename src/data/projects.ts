@@ -24,6 +24,7 @@ export const projects: readonly Project[] = [
       'Exibição e conferência do valor total das notas fiscais',
       'Rastreabilidade entre registros financeiros e notas fiscais',],
     techIds: ['csharp', 'dotnet', 'windowsForms', 'postgresql'],
+    placeholder: 'Selecta Sistemas Ltda',
     isPlaceholder: true,
   },
   {

@@ -93,6 +93,7 @@ export interface Project {
   github?: ProjectLink;
   demo?: ProjectLink;
   /** Marca o card como exemplo a ser substituído. */
+  placeholder?: string;
   isPlaceholder?: boolean;
 }
 
