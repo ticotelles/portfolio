@@ -20,7 +20,7 @@ const mui = tech('mui', 'Material UI', 'MUI', 'materialui/materialui-original.sv
 
 const csharp = tech('csharp', 'C#', 'C#', 'csharp/csharp-original.svg');
 const dotnet = tech('dotnet', '.NET', '.N', 'dotnetcore/dotnetcore-original.svg');
-const windowsForms = tech('windows forms', 'Windows Forms', 'WF', 'windows8/windows8-original.svg');
+const windowsForms = tech('windowsForms', 'Windows Forms', 'WF', 'windows8/windows8-original.svg');
 const aspnet = tech('aspnet', 'ASP.NET', 'ASP', 'dotnetcore/dotnetcore-original.svg');
 const nodejs = tech('nodejs', 'Node.js', 'No', 'nodejs/nodejs-original.svg');
 const express = tech('express', 'Express', 'Ex', 'express/express-original.svg', true);
