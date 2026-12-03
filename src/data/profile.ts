@@ -9,9 +9,9 @@ export const profile: Profile = {
   availability: 'Disponível para novas oportunidades',
   location: 'Montes Claros, MG — Brasil',
   // TODO: substitua pelos seus dados reais de contato.
-  email: 'seu-email@exemplo.com',
-  github: 'https://github.com/',
-  linkedin: 'https://www.linkedin.com/in/',
+  email: 'arthur.telles@ufvjm.edu.br',
+  github: 'https://github.com/ticotelles',
+  linkedin: 'https://www.linkedin.com/in/arthurticotelles/',
   // Coloque o PDF em /public com este nome (ou ajuste o caminho).
   resumeUrl: '/curriculo-arthur-telles.pdf',
   resumeFileName: 'Curriculo-Arthur-Telles.pdf',
