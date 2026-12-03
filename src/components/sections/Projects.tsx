@@ -77,15 +77,6 @@ function ProjectCard({ project }: { project: Project }) {
               <p className="mt-1.5 text-sm leading-relaxed text-fg-muted">{project.problem}</p>
             </div>
 
-            {/* <ul className="mt-5 space-y-2">
-              {project.features.map((feature) => (
-                <li key={feature} className="flex gap-3 text-sm text-fg-muted">
-                  <span aria-hidden="true" className="mt-2 size-1.5 shrink-0 rounded-sm bg-accent" />
-                  {feature}
-                </li>
-              ))}
-            </ul> */}
-
             <ul className="mt-6 flex flex-wrap gap-2" aria-label="Stack tecnológica">
               {project.techIds.map((techId) => {
                 const tech = technologyIndex.get(techId);
@@ -191,9 +182,10 @@ function ProjectCard({ project }: { project: Project }) {
                     Ver projeto
                   </ButtonLink>
                 ) : (
-                  <Button variant="secondary" disabled icon={<ArrowUpRight className="size-4" />}>
-                    Ver projeto
-                  </Button>
+                  <div></div>
+                  // <Button variant="secondary" disabled icon={<ArrowUpRight className="size-4" />}>
+                  //   Ver projeto
+                  // </Button>
                 )}
                 {project.github ? (
                   <a

@@ -31,7 +31,7 @@ export interface Profile {
   resumeFileName: string;
 }
 
-export type TechCategoryId = 'frontend' | 'backend' | 'database' | 'cloud';
+export type TechCategoryId = 'frontend' | 'backend' | 'database' | 'cloud' | 'mobile';
 
 export interface Technology {
   id: string;
